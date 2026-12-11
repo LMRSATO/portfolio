@@ -47,24 +47,14 @@ Infraestructura que combina servidores locales y en la nube, mantiene los servic
 
 ## Informes de prácticas
 
-### Servidores DHCP, DNS y FTP en Windows Server y Ubuntu Server
+Cada práctica tiene su propio repositorio, con una explicación sencilla y el informe completo en PDF.
 
-**[Ver informe completo (PDF)](examen_WIN_LIN.pdf)**
-
-Cuando un ordenador se conecta a una red, alguien le asigna una dirección, alguien traduce los nombres que escribimos a esas direcciones y alguien guarda los archivos compartidos. En este proyecto monté desde cero los servidores que hacen ese trabajo.
-
-| Servicio | Qué hace |
-|---|---|
-| **DHCP** | Reparte automáticamente las direcciones a cada equipo, con reservas fijas para los servidores |
-| **DNS** | Traduce nombres a direcciones. Dos servidores que se copian entre sí: si uno se apaga, el otro sigue respondiendo |
-| **FTP** | Carpeta compartida con permisos por usuario: profesores con lectura y escritura, alumnos solo lectura |
-
-Montaje completo en las dos plataformas sobre máquinas virtuales Hyper-V. El informe incluye la configuración paso a paso, las pruebas y los problemas encontrados con su solución.
-
-![Windows Server](https://img.shields.io/badge/Windows_Server_2022-0078D4?style=flat-square)
-![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Hyper-V](https://img.shields.io/badge/Hyper--V-5E5E5E?style=flat-square)
-![BIND9](https://img.shields.io/badge/BIND9-1f3864?style=flat-square)
+| Práctica | Qué es | Repositorio |
+|---|---|---|
+| **Servidores DHCP, DNS y FTP** | Los tres servicios básicos de una red, montados en Windows Server y en Ubuntu Server | [![Ver](https://img.shields.io/badge/Ver_repo-1f3864?style=flat-square&logo=github&logoColor=white)](https://github.com/LMRSATO/Servidores-DHCP-DNS-FTP) |
+| **Directivas de grupo (GPO)** | Un solo "reglamento" que controla todos los ordenadores de una empresa | [![Ver](https://img.shields.io/badge/Ver_repo-1f3864?style=flat-square&logo=github&logoColor=white)](https://github.com/LMRSATO/GPO-Directivas-de-grupo) |
+| **RAID 5** | Tres discos que funcionan como uno y aguantan que uno se rompa | [![Ver](https://img.shields.io/badge/Ver_repo-1f3864?style=flat-square&logo=github&logoColor=white)](https://github.com/LMRSATO/RAID5-Windows-Server) |
+| **Cuotas de disco** | Un límite de espacio para cada usuario del servidor | [![Ver](https://img.shields.io/badge/Ver_repo-1f3864?style=flat-square&logo=github&logoColor=white)](https://github.com/LMRSATO/Cuotas-de-disco-Windows-Server) |
 
 ---
 
